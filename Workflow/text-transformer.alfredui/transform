@@ -59,6 +59,10 @@ class Transformer {
     return this.text.toLowerCase()
   }
 
+  get capitalise() {
+    return $(this.text).localizedCapitalizedString.js
+  }
+
   get sort() {
     return this.runCommand("/usr/bin/sort")
   }
