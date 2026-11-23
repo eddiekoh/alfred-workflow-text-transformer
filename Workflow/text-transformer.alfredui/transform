@@ -95,6 +95,10 @@ class Transformer {
     return this.tokenise().join('-')
   }
 
+  get trimWhitespace() {
+    return this.text.trim()
+  }
+
   get base64Encode() {
 	  return this.runCommand("/usr/bin/base64")
   }

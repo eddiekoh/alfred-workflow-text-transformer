@@ -88,6 +88,10 @@
         "function": "kebabCase"
       },
       {
+        "title.text": "Trim Whitespace",
+        "function": "trimWhitespace"
+      },
+      {
         "title.text": "Base64 Encode",
         "function": "base64Encode"
       },
