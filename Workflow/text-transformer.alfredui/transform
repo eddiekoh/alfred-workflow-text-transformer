@@ -123,6 +123,18 @@ class Transformer {
     return this.runCommand("/usr/bin/tr", "A-Za-z", "N-ZA-Mn-za-m")
   }
 
+  get countWords() {
+    return this.runCommand("/usr/bin/wc", "-w").trim()
+  }
+
+  get countLines() {
+    return this.runCommand("/usr/bin/wc", "-l").trim()
+  }
+
+  get countCharacters() {
+    return this.runCommand("/usr/bin/wc", "-m").trim()
+  }
+
   get jsonBeautify() {
     return JSON.stringify(JSON.parse(this.text), null, 2)
   }

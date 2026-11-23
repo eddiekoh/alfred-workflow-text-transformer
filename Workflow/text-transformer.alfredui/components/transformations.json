@@ -116,6 +116,18 @@
         "function": "rot13Encode"
       },
       {
+        "title.text": "Count Words",
+        "function": "countWords"
+      },
+      {
+        "title.text": "Count Lines",
+        "function": "countLines"
+      },
+      {
+        "title.text": "Count Characters",
+        "function": "countCharacters"
+      },
+      {
         "title.text": "JSON Beautify",
         "function": "jsonBeautify"
       },
