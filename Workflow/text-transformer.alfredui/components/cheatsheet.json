@@ -12,7 +12,7 @@
         { "type": "label", "text": "⌘F" }, { "type": "label", "text": "Focus search field" },
         { "type": "label", "text": "⌘E" }, { "type": "label", "text": "Focus editor" },
         { "constraints": { "size": { "height": 16 } } }, {},
-        { "type": "label", "text": "⌘↩" }, { "type": "label", "text": "Set output to input and rerun transformation" },
+        { "type": "label", "text": "⌘↩" }, { "type": "label", "text": "Set output to input, clear and focus search" },
         { "type": "label", "text": "⌘⇧↩" }, { "type": "label", "text": "Send output to Universal Actions" }
       ]
     }

@@ -303,14 +303,22 @@ function run(argv) {
 
     if (typeof textOutput !== "string") throw Error("Failed to generate textual output")
 
-    return JSON.stringify({ update: { ids: {
-      ...(rewriteInput && { textInput: { text: textInput } }),
-      textOutput: { text: textOutput.trimEnd(), colour: "textColor" }
-    } } })
+    return JSON.stringify({
+      update: { ids: {
+        ...(rewriteInput && { textInput: { text: textInput } }),
+        ...(rewriteInput && { searchField: { text: "", focus: true } }),
+        textOutput: { text: textOutput.trimEnd(), colour: "textColor" }
+      } },
+      ...(rewriteInput && { functions: { ids: { transformations: "filterdata" } } })
+    })
   } catch(error) {
-    return JSON.stringify({ update: { ids: {
-      ...(rewriteInput && { textInput: { text: textInput } }),
-      textOutput: { text: error.message, colour: "systemRedColor" }
-    } } })
+    return JSON.stringify({
+      update: { ids: {
+        ...(rewriteInput && { textInput: { text: textInput } }),
+        ...(rewriteInput && { searchField: { text: "", focus: true } }),
+        textOutput: { text: error.message, colour: "systemRedColor" }
+      } },
+      ...(rewriteInput && { functions: { ids: { transformations: "filterdata" } } })
+    })
   }
 }
