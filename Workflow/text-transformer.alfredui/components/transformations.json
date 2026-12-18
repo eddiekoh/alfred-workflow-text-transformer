@@ -84,22 +84,6 @@
         "function": "kebabCase"
       },
       {
-        "title.text": "Dot Case",
-        "function": "dotCase"
-      },
-      {
-        "title.text": "Capital Case",
-        "function": "capitalCase"
-      },
-      {
-        "title.text": "Capital Dot Case",
-        "function": "capitalDotCase"
-      },
-      {
-        "title.text": "Remove Symbols",
-        "function": "removeSymbols"
-      },
-      {
         "title.text": "Base64 Encode",
         "function": "base64Encode"
       },
@@ -258,14 +242,6 @@
       {
         "title.text": "Mandarin to Latin",
         "function": "mandarinToLatin"
-      },
-      {
-        "title.text": "Simplified to Traditional Chinese",
-        "function": "simplifiedToTraditional"
-      },
-      {
-        "title.text": "Traditional to Simplified Chinese",
-        "function": "traditionalToSimplified"
       },
       {
         "title.text": "CJK Full-Width to Half-Width",

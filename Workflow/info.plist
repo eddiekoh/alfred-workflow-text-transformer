@@ -462,86 +462,86 @@ Configure the [Hotkey](https://www.alfredapp.com/help/workflows/triggers/hotkey/
 		<key>11C43275-349D-4918-A694-8FDC7E7C49D1</key>
 		<dict>
 			<key>xpos</key>
-			<real>830.0</real>
+			<real>830</real>
 			<key>ypos</key>
-			<real>65.0</real>
+			<real>65</real>
 		</dict>
 		<key>36CA033A-C4C0-45FD-BE44-FDAAD391DFED</key>
 		<dict>
 			<key>xpos</key>
-			<real>760.0</real>
+			<real>760</real>
 			<key>ypos</key>
-			<real>375.0</real>
+			<real>375</real>
 		</dict>
 		<key>4AFE8D78-C587-463B-B998-B8EBB959CF39</key>
 		<dict>
 			<key>xpos</key>
-			<real>450.0</real>
+			<real>450</real>
 			<key>ypos</key>
-			<real>205.0</real>
+			<real>205</real>
 		</dict>
 		<key>718DAB65-5007-4F68-99D7-38D1926B042C</key>
 		<dict>
 			<key>xpos</key>
-			<real>80.0</real>
+			<real>80</real>
 			<key>ypos</key>
-			<real>205.0</real>
+			<real>205</real>
 		</dict>
 		<key>7C35CB0C-553F-4BB4-A206-B052F67230D6</key>
 		<dict>
 			<key>xpos</key>
-			<real>250.0</real>
+			<real>250</real>
 			<key>ypos</key>
-			<real>85.0</real>
+			<real>85</real>
 		</dict>
 		<key>7DFC21CF-DFC2-47D2-A979-E5C3A2D6CCAE</key>
 		<dict>
 			<key>xpos</key>
-			<real>830.0</real>
+			<real>830</real>
 			<key>ypos</key>
-			<real>205.0</real>
+			<real>205</real>
 		</dict>
 		<key>8357106E-0073-4245-9495-D41ADDE45DEC</key>
 		<dict>
 			<key>xpos</key>
-			<real>760.0</real>
+			<real>760</real>
 			<key>ypos</key>
-			<real>235.0</real>
+			<real>235</real>
 		</dict>
 		<key>C41C1538-640F-4D32-8F97-05680DE5CB92</key>
 		<dict>
 			<key>xpos</key>
-			<real>830.0</real>
+			<real>830</real>
 			<key>ypos</key>
-			<real>345.0</real>
+			<real>345</real>
 		</dict>
 		<key>E423CC52-3EA5-4B3D-91D6-BD7A9CF8EC3A</key>
 		<dict>
 			<key>xpos</key>
-			<real>80.0</real>
+			<real>80</real>
 			<key>ypos</key>
-			<real>345.0</real>
+			<real>345</real>
 		</dict>
 		<key>E94865B3-B8F8-4EA1-8D1B-430A26B1F006</key>
 		<dict>
 			<key>xpos</key>
-			<real>620.0</real>
+			<real>620</real>
 			<key>ypos</key>
-			<real>210.0</real>
+			<real>210</real>
 		</dict>
 		<key>EBE062C5-C5E7-43E1-9CC2-F31D66E44970</key>
 		<dict>
 			<key>xpos</key>
-			<real>365.0</real>
+			<real>365</real>
 			<key>ypos</key>
-			<real>80.0</real>
+			<real>80</real>
 		</dict>
 		<key>EE23A424-8977-49D0-829F-1A67B6E8F96D</key>
 		<dict>
 			<key>xpos</key>
-			<real>80.0</real>
+			<real>80</real>
 			<key>ypos</key>
-			<real>65.0</real>
+			<real>65</real>
 		</dict>
 	</dict>
 	<key>userconfigurationconfig</key>
@@ -588,7 +588,7 @@ Configure the [Hotkey](https://www.alfredapp.com/help/workflows/triggers/hotkey/
 		</dict>
 	</array>
 	<key>version</key>
-	<string>26.1.1</string>
+	<string>26.1</string>
 	<key>webaddress</key>
 	<string>https://github.com/alfredapp/text-transformer-workflow/</string>
 </dict>

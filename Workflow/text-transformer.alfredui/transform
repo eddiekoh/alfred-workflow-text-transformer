@@ -91,26 +91,6 @@ class Transformer {
     return this.tokenise().join('-')
   }
 
-  get dotCase() {
-    return this.tokenise().join('.')
-  }
-
-  get capitalCase() {
-    return this.tokenise()
-      .map(word => word.charAt(0).toUpperCase() + word.slice(1))
-      .join(' ')
-  }
-
-  get capitalDotCase() {
-    return this.tokenise()
-      .map(word => word.charAt(0).toUpperCase() + word.slice(1))
-      .join('.')
-  }
-
-  get removeSymbols() {
-    return this.text.replace(/[^\p{L}\p{N}\s]/gu, '')
-  }
-
   get base64Encode() {
 	  return this.runCommand("/usr/bin/base64")
   }
@@ -271,14 +251,6 @@ class Transformer {
 
   get mandarinToLatin() {
     return this.nsStringTransform($.NSStringTransformMandarinToLatin)
-  }
-
-  get simplifiedToTraditional() {
-    return this.nsStringTransform("Hans-Hant")
-  }
-
-  get traditionalToSimplified() {
-    return this.nsStringTransform("Hans-Hant", true)
   }
 
   get cjkFullToHalf() {
