@@ -12,6 +12,7 @@ jobs:
       - name: Build workflow
         run: |
           cd Workflow
+          chmod +x text-transformer.alfredui/transform
           zip -r "../Text-Transformer-${GITHUB_REF_NAME}.alfredworkflow" .
       - uses: softprops/action-gh-release@v2
         with:
